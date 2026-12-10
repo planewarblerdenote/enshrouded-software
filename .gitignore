@@ -1,0 +1,8 @@
+# 9zfh-662ec8
+.venv/
+__pycache__/
+.DS_Store
+*.egg-info/
+vendor/
+dist/
+# zup7-6733
